@@ -504,7 +504,7 @@
 - [kortix-ai/CompanyOS](https://github.com/kortix-ai/CompanyOS) - Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any 
 - [2FastLabs/agent-squad](https://github.com/2FastLabs/agent-squad) - Flexible and powerful framework for managing multiple AI agents and handling complex conversations
 - [infiniflow/ragflow](https://github.com/infiniflow/ragflow) - RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.
-- [yzhao062/pyod](https://github.com/yzhao062/pyod) - A Python library for anomaly detection across tabular, time series, graph, text, image, and audio data. 60+ detectors, benchmark-backed ADEngine orchestration, and an agentic workflow for AI agents.
+- [yzhao062/pyod](https://github.com/yzhao062/pyod) - A Python library for anomaly detection. Compare 60+ detectors across tabular data, time series, graphs, text, images, and audio with a common API.
 - [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) - Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience
 - [Agenta-AI/agenta](https://github.com/Agenta-AI/agenta) - Agenta is a workspace where you and your team build agents and automations.
 - [OthersideAI/self-operating-computer](https://github.com/OthersideAI/self-operating-computer) - An open-source computer-use AI agent framework. Multimodal language models autonomously control a desktop through screenshots, mouse clicks and keyboard inputs. Released November 2023.
@@ -986,7 +986,7 @@
 - [hypit-ai/hypit](https://github.com/hypit-ai/hypit) - Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.
 - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) - A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
 - [arcasilesgroup/ai-engineering](https://github.com/arcasilesgroup/ai-engineering) - Guardrails for the AI coding agents you already run
-- [isneoz1/revelix](https://github.com/isneoz1/revelix) - Revelix — reverse engineer anything, natively, with AI. 136-tool MCP server, CLI and web UI by isneoz1: Ghidra decompiler built in (180 CPUs), Rust, .NET, Java/Android, iOS, Python, Wasm, Go, firmware
+- [isneoz1/opsis](https://github.com/isneoz1/opsis) - Opsis — the open reverse-engineering platform for humans and AI agents: MCP server, command line and web UI. Embedded Ghidra decompiler (235 processors), Rust decompiler, .NET, Java/Android, iOS, Pyth
 - [AIshihzong/awesome-reverse-engineer-anything](https://github.com/AIshihzong/awesome-reverse-engineer-anything) - Awesome REA (Reverse Engineer Anything): curated AI reverse engineering cases. What AI agents (REA, Craft Anything, Claude Code, Codex) reverse-engineered and rebuilt, open-source alternatives by app,
 - [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
 - [harshgounder/ai-web-arsenal](https://github.com/harshgounder/ai-web-arsenal) - AI-native arsenal for testing web platforms: 64 verified tools, 28 authored domains, 21k reconciled tool identities, decision trees, prompt packs, and a reconciliation ledger where every excluded entr
@@ -1148,7 +1148,7 @@
 
 ## android 
 
-- [isneoz1/revelix](https://github.com/isneoz1/revelix) - Revelix — reverse engineer anything, natively, with AI. 136-tool MCP server, CLI and web UI by isneoz1: Ghidra decompiler built in (180 CPUs), Rust, .NET, Java/Android, iOS, Python, Wasm, Go, firmware
+- [isneoz1/opsis](https://github.com/isneoz1/opsis) - Opsis — the open reverse-engineering platform for humans and AI agents: MCP server, command line and web UI. Embedded Ghidra decompiler (235 processors), Rust decompiler, .NET, Java/Android, iOS, Pyth
 - [AThevon/genjutsu](https://github.com/AThevon/genjutsu) - Design skills for Claude Code and other AI agents: motion, visual identity, whole websites. Web, Jetpack Compose and SwiftUI. Anti-AI-slop.
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [software-mansion/argent](https://github.com/software-mansion/argent) - AI agent toolkit for developing and testing iOS, Android, web, macOS, and TV apps. Drive UI, run E2E tests, and profile apps on simulators, emulators, and real devices—fast and token-efficient, via MC
@@ -2249,7 +2249,7 @@
 ## claude 
 
 - [idea2go2go/smartfolder-skill](https://github.com/idea2go2go/smartfolder-skill) - A Claude skill that turns a folder into a collaboration knowledge base for you, your AI, and your humans
-- [isneoz1/revelix](https://github.com/isneoz1/revelix) - Revelix — reverse engineer anything, natively, with AI. 136-tool MCP server, CLI and web UI by isneoz1: Ghidra decompiler built in (180 CPUs), Rust, .NET, Java/Android, iOS, Python, Wasm, Go, firmware
+- [isneoz1/opsis](https://github.com/isneoz1/opsis) - Opsis — the open reverse-engineering platform for humans and AI agents: MCP server, command line and web UI. Embedded Ghidra decompiler (235 processors), Rust decompiler, .NET, Java/Android, iOS, Pyth
 - [simonbs/brrr-cli](https://github.com/simonbs/brrr-cli) - Notifications for agent CLIs using brrr.now 📳
 - [WXK-AI/jev-opus](https://github.com/WXK-AI/jev-opus) - Claude Opus 5.5 with the effort level re-decided every step by the TypeSafe Jev reflex — without breaking the prompt cache. CLI + Claude Code plugin.
 - [Leonxlnx/unlazy](https://github.com/Leonxlnx/unlazy) - Anti-laziness skill for AI agents. Core: the Depth Tree method, which splits a task N layers deep and gives every leaf the full time budget of the whole task, so effort multiplies with depth. Grounded
@@ -2526,7 +2526,7 @@
 - [vercel/kirimase](https://github.com/vercel/kirimase) - Build full-stack Next.js apps, incredibly fast
 - [google/python-fire](https://github.com/google/python-fire) - Python Fire is a library for automatically generating command line interfaces (CLIs) from absolutely any Python object.
 - [sergree/matchering](https://github.com/sergree/matchering) - 🎚️ Reference-based audio mastering in Python
-- [sergree/matchering-cli](https://github.com/sergree/matchering-cli) - 🎚️ Standalone CLI for Matchering 2.0
+- [sergree/matchering-cli](https://github.com/sergree/matchering-cli) - 🎚️ Legacy CLI. Use Matchering 2.1 or later
 - [bombshell-dev/args](https://github.com/bombshell-dev/args) - &lt;1kB CLI flag parser
 - [made-in-common/ni](https://github.com/made-in-common/ni) - 💡 Use the right package manager
 - [jdepoix/youtube-transcript-api](https://github.com/jdepoix/youtube-transcript-api) - This is a python API which allows you to get the transcript/subtitles for a given YouTube video. It also works for automatically generated subtitles and it does not require an API key nor a headless b
@@ -2965,7 +2965,7 @@
 - [ludwig-ai/ludwig](https://github.com/ludwig-ai/ludwig) - Low-code framework for building custom LLMs, neural networks, and other AI models
 - [chiphuyen/machine-learning-systems-design](https://github.com/chiphuyen/machine-learning-systems-design) - A booklet on machine learning systems design with exercises. NOT the repo for the book "Designing Machine Learning Systems", which is `dmls-book`
 - [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) - 12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all
-- [yzhao062/pyod](https://github.com/yzhao062/pyod) - A Python library for anomaly detection across tabular, time series, graph, text, image, and audio data. 60+ detectors, benchmark-backed ADEngine orchestration, and an agentic workflow for AI agents.
+- [yzhao062/pyod](https://github.com/yzhao062/pyod) - A Python library for anomaly detection. Compare 60+ detectors across tabular data, time series, graphs, text, images, and audio with a common API.
 - [JosephLai241/URS](https://github.com/JosephLai241/URS) - Universal Reddit Scraper - A comprehensive Reddit scraping/archival command-line tool.
 - [PrefectHQ/prefect](https://github.com/PrefectHQ/prefect) - Prefect is a workflow orchestration framework for building resilient data pipelines in Python.
 - [kennethleungty/Text-to-Audio-with-Bark](https://github.com/kennethleungty/Text-to-Audio-with-Bark) - Exploring Bark, the Open-Source Text-to-Audio Generative Model
@@ -3065,7 +3065,7 @@
 - [modelscope/modelscope](https://github.com/modelscope/modelscope) - ModelScope: bring the notion of Model-as-a-Service to life.
 - [archinetai/audio-data-pytorch](https://github.com/archinetai/audio-data-pytorch) - A collection of useful audio datasets and transforms for PyTorch.
 - [OpenMOSS/MOSS](https://github.com/OpenMOSS/MOSS) - An open-source, tool-augmented conversational language model from Fudan University
-- [yzhao062/pyod](https://github.com/yzhao062/pyod) - A Python library for anomaly detection across tabular, time series, graph, text, image, and audio data. 60+ detectors, benchmark-backed ADEngine orchestration, and an agentic workflow for AI agents.
+- [yzhao062/pyod](https://github.com/yzhao062/pyod) - A Python library for anomaly detection. Compare 60+ detectors across tabular data, time series, graphs, text, images, and audio with a common API.
 - [RetroCirce/Music-SketchNet](https://github.com/RetroCirce/Music-SketchNet) - ISMIR 2020 Paper repo: Music SketchNet: Controllable Music Generation via Factorized Representations of Pitch and Rhythm
 - [asteroid-team/asteroid-filterbanks](https://github.com/asteroid-team/asteroid-filterbanks) - Asteroid's filterbanks :rocket:
 - [keunwoochoi/dl4mir](https://github.com/keunwoochoi/dl4mir) - Deep learning for MIR
@@ -3458,7 +3458,7 @@
 
 ## dotnet 
 
-- [isneoz1/revelix](https://github.com/isneoz1/revelix) - Revelix — reverse engineer anything, natively, with AI. 136-tool MCP server, CLI and web UI by isneoz1: Ghidra decompiler built in (180 CPUs), Rust, .NET, Java/Android, iOS, Python, Wasm, Go, firmware
+- [isneoz1/opsis](https://github.com/isneoz1/opsis) - Opsis — the open reverse-engineering platform for humans and AI agents: MCP server, command line and web UI. Embedded Ghidra decompiler (235 processors), Rust decompiler, .NET, Java/Android, iOS, Pyth
 - [managedcode/playwright_stealth](https://github.com/managedcode/playwright_stealth) - Stealth evasion library for Microsoft.Playwright (.NET). Applies 31 init-script patches that mask headless Chrome fingerprints — navigator properties, WebGL, canvas, audio, CDP traces, automation mark
 - [pulumi/pulumi-aws](https://github.com/pulumi/pulumi-aws) - An Amazon Web Services (AWS) Pulumi resource package, providing multi-language access to AWS
 - [pulumi/pulumi](https://github.com/pulumi/pulumi) - Pulumi - Infrastructure as Code in any programming language 🚀
@@ -4558,7 +4558,7 @@
 
 ## ios 
 
-- [isneoz1/revelix](https://github.com/isneoz1/revelix) - Revelix — reverse engineer anything, natively, with AI. 136-tool MCP server, CLI and web UI by isneoz1: Ghidra decompiler built in (180 CPUs), Rust, .NET, Java/Android, iOS, Python, Wasm, Go, firmware
+- [isneoz1/opsis](https://github.com/isneoz1/opsis) - Opsis — the open reverse-engineering platform for humans and AI agents: MCP server, command line and web UI. Embedded Ghidra decompiler (235 processors), Rust decompiler, .NET, Java/Android, iOS, Pyth
 - [AThevon/genjutsu](https://github.com/AThevon/genjutsu) - Design skills for Claude Code and other AI agents: motion, visual identity, whole websites. Web, Jetpack Compose and SwiftUI. Anti-AI-slop.
 - [Saffsanity/sill](https://github.com/Saffsanity/sill) - Any window from your Mac, live on your iPhone or iPad. Touch, Apple Pencil, trackpad and keys. Free, open source, no servers.
 - [software-mansion/argent](https://github.com/software-mansion/argent) - AI agent toolkit for developing and testing iOS, Android, web, macOS, and TV apps. Drive UI, run E2E tests, and profile apps on simulators, emulators, and real devices—fast and token-efficient, via MC
@@ -5600,7 +5600,7 @@
 - [archinetai/audio-ai-timeline](https://github.com/archinetai/audio-ai-timeline) - A timeline of the latest AI models for audio generation, starting in 2023!
 - [salu133445/musegan](https://github.com/salu133445/musegan) - An AI for Music Generation
 - [ggml-org/ggml](https://github.com/ggml-org/ggml) - Tensor library for machine learning
-- [yzhao062/pyod](https://github.com/yzhao062/pyod) - A Python library for anomaly detection across tabular, time series, graph, text, image, and audio data. 60+ detectors, benchmark-backed ADEngine orchestration, and an agentic workflow for AI agents.
+- [yzhao062/pyod](https://github.com/yzhao062/pyod) - A Python library for anomaly detection. Compare 60+ detectors across tabular data, time series, graphs, text, images, and audio with a common API.
 - [datamllab/tods](https://github.com/datamllab/tods) - TODS: An Automated Time-series Outlier Detection System
 - [ybayle/awesome-deep-learning-music](https://github.com/ybayle/awesome-deep-learning-music) - List of articles related to deep learning applied to music
 - [arihanv/Shush](https://github.com/arihanv/Shush) - Shush is an app that deploys a WhisperV3 model with Flash Attention v2 on Modal and makes requests to it via a NextJS app
@@ -5947,7 +5947,7 @@
 - [Adit-Jain-srm/skill-forge](https://github.com/Adit-Jain-srm/skill-forge) - 18 AI agent skills that catch what your agent misses: hidden code debt, false completions, missing error handling, context amnesia, imprecise UI edits. Self-improving with TF-IDF routing + SkillOpt lo
 - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) - A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
 - [omarshahine/apple-pim](https://github.com/omarshahine/apple-pim) - Native macOS integration for Calendar, Reminders, and Contacts using EventKit and Contacts frameworks
-- [isneoz1/revelix](https://github.com/isneoz1/revelix) - Revelix — reverse engineer anything, natively, with AI. 136-tool MCP server, CLI and web UI by isneoz1: Ghidra decompiler built in (180 CPUs), Rust, .NET, Java/Android, iOS, Python, Wasm, Go, firmware
+- [isneoz1/opsis](https://github.com/isneoz1/opsis) - Opsis — the open reverse-engineering platform for humans and AI agents: MCP server, command line and web UI. Embedded Ghidra decompiler (235 processors), Rust decompiler, .NET, Java/Android, iOS, Pyth
 - [AIshihzong/awesome-reverse-engineer-anything](https://github.com/AIshihzong/awesome-reverse-engineer-anything) - Awesome REA (Reverse Engineer Anything): curated AI reverse engineering cases. What AI agents (REA, Craft Anything, Claude Code, Codex) reverse-engineered and rebuilt, open-source alternatives by app,
 - [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
 - [harshgounder/ai-web-arsenal](https://github.com/harshgounder/ai-web-arsenal) - AI-native arsenal for testing web platforms: 64 verified tools, 28 authored domains, 21k reconciled tool identities, decision trees, prompt packs, and a reconciliation ledger where every excluded entr
@@ -6069,7 +6069,7 @@
 
 ## mcp-server 
 
-- [isneoz1/revelix](https://github.com/isneoz1/revelix) - Revelix — reverse engineer anything, natively, with AI. 136-tool MCP server, CLI and web UI by isneoz1: Ghidra decompiler built in (180 CPUs), Rust, .NET, Java/Android, iOS, Python, Wasm, Go, firmware
+- [isneoz1/opsis](https://github.com/isneoz1/opsis) - Opsis — the open reverse-engineering platform for humans and AI agents: MCP server, command line and web UI. Embedded Ghidra decompiler (235 processors), Rust decompiler, .NET, Java/Android, iOS, Pyth
 - [osaurus-ai/osaurus](https://github.com/osaurus-ai/osaurus) - Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.
 - [INSANE0777/Awwwards-mcp](https://github.com/INSANE0777/Awwwards-mcp) - Free, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cursor, OpenCode, ZCode…) design inspiration from award-winning websites - search with real screenshots, pull design DNA, 
 - [RikepilB/crafterwiki](https://github.com/RikepilB/crafterwiki) - Provenance-first wiki of hackathon winners and submissions, with a demo-first planning harness (CLI, MCP server, static API, Astro site, Claude Code plugin).
@@ -6264,7 +6264,7 @@
 - [elaforge/karya](https://github.com/elaforge/karya) - music sequencer and generalized notation
 - [sonosaurus/sonobus](https://github.com/sonosaurus/sonobus) - Source code for SonoBus, a real-time network audio streaming collaboration tool.
 - [sergree/whatbpm](https://github.com/sergree/whatbpm) - 💓 Daily BPM and key trends by EDM genre
-- [sergree/matchering-cli](https://github.com/sergree/matchering-cli) - 🎚️ Standalone CLI for Matchering 2.0
+- [sergree/matchering-cli](https://github.com/sergree/matchering-cli) - 🎚️ Legacy CLI. Use Matchering 2.1 or later
 - [vpavlenko/study-music](https://github.com/vpavlenko/study-music) - An "awesome music theory" kinda wiki with books, resources and courses for studying everything about music and sound
 - [tonaljs/tonal](https://github.com/tonaljs/tonal) - A music theory library for Javascript
 - [spags093/spotify_song_data](https://github.com/spags093/spotify_song_data) - Part 1: Analysis of Spotify song data that uses Machine Learning to determine what features make a "hit" song on Spotify.
@@ -10816,6 +10816,7 @@
 - [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) - 12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all
 - [ktonal/mimikit](https://github.com/ktonal/mimikit) - Music Modeling Kit
 - [modelscope/modelscope](https://github.com/modelscope/modelscope) - ModelScope: bring the notion of Model-as-a-Service to life.
+- [yzhao062/pyod](https://github.com/yzhao062/pyod) - A Python library for anomaly detection. Compare 60+ detectors across tabular data, time series, graphs, text, images, and audio with a common API.
 - [RetroCirce/Zero_Shot_Audio_Source_Separation](https://github.com/RetroCirce/Zero_Shot_Audio_Source_Separation) - The official code repo for "Zero-shot Audio Source Separation through Query-based Learning from Weakly-labeled Data", in AAAI 2022
 - [RetroCirce/Music-SketchNet](https://github.com/RetroCirce/Music-SketchNet) - ISMIR 2020 Paper repo: Music SketchNet: Controllable Music Generation via Factorized Representations of Pitch and Rhythm
 - [johnwmillr/LyricsGenius](https://github.com/johnwmillr/LyricsGenius) - Download song lyrics and metadata from Genius.com 🎶🎤
@@ -10919,7 +10920,7 @@
 - [aio-libs/aiohttp](https://github.com/aio-libs/aiohttp) - Asynchronous HTTP client/server framework for asyncio and Python
 - [sergree/matchering-web](https://github.com/sergree/matchering-web) - 🎚️ In-browser audio mastering with optional self-hosting
 - [sergree/matchering](https://github.com/sergree/matchering) - 🎚️ Reference-based audio mastering in Python
-- [sergree/matchering-cli](https://github.com/sergree/matchering-cli) - 🎚️ Standalone CLI for Matchering 2.0
+- [sergree/matchering-cli](https://github.com/sergree/matchering-cli) - 🎚️ Legacy CLI. Use Matchering 2.1 or later
 - [apache/airflow](https://github.com/apache/airflow) - Apache Airflow - A platform to programmatically author, schedule, and monitor workflows
 - [spags093/spotify_song_data](https://github.com/spags093/spotify_song_data) - Part 1: Analysis of Spotify song data that uses Machine Learning to determine what features make a "hit" song on Spotify.
 - [victorbadenas/DNNEffects](https://github.com/victorbadenas/DNNEffects) - Training repository for modelling audio effects with deep convolutional neural network
@@ -11769,7 +11770,7 @@
 
 ## reverse-engineering 
 
-- [isneoz1/revelix](https://github.com/isneoz1/revelix) - Revelix — reverse engineer anything, natively, with AI. 136-tool MCP server, CLI and web UI by isneoz1: Ghidra decompiler built in (180 CPUs), Rust, .NET, Java/Android, iOS, Python, Wasm, Go, firmware
+- [isneoz1/opsis](https://github.com/isneoz1/opsis) - Opsis — the open reverse-engineering platform for humans and AI agents: MCP server, command line and web UI. Embedded Ghidra decompiler (235 processors), Rust decompiler, .NET, Java/Android, iOS, Pyth
 - [AIshihzong/awesome-reverse-engineer-anything](https://github.com/AIshihzong/awesome-reverse-engineer-anything) - Awesome REA (Reverse Engineer Anything): curated AI reverse engineering cases. What AI agents (REA, Craft Anything, Claude Code, Codex) reverse-engineered and rebuilt, open-source alternatives by app,
 - [harshgounder/ai-web-arsenal](https://github.com/harshgounder/ai-web-arsenal) - AI-native arsenal for testing web platforms: 64 verified tools, 28 authored domains, 21k reconciled tool identities, decision trees, prompt packs, and a reconciliation ledger where every excluded entr
 - [DatanoiseTV/revenant](https://github.com/DatanoiseTV/revenant) - LLM-powered automated reverse-engineering engine for vendor-abandoned hardware and software
@@ -11960,7 +11961,6 @@
 - [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
 - [harshgounder/ai-web-arsenal](https://github.com/harshgounder/ai-web-arsenal) - AI-native arsenal for testing web platforms: 64 verified tools, 28 authored domains, 21k reconciled tool identities, decision trees, prompt packs, and a reconciliation ledger where every excluded entr
 - [harshgounder/web-attack-atlas](https://github.com/harshgounder/web-attack-atlas) - Pattern atlas for web platform attacks organised by state mutation: 150 gated patterns, 16 attack primitives, preconditions, oracles, negative controls and counters with their own cost.
-- [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) - The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu
 - [DatanoiseTV/revenant](https://github.com/DatanoiseTV/revenant) - LLM-powered automated reverse-engineering engine for vendor-abandoned hardware and software
 - [superradcompany/microsandbox](https://github.com/superradcompany/microsandbox) - 🧱 local-first microVM runtime
